@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --luxe-navy: #081324;
+    --luxe-navy-deep: #050c18;
+    --luxe-navy-card: #0e1e36;
+    --luxe-ivory: #fbf8f2;
+    --luxe-ivory-warm: #f4ede0;
+    --luxe-espresso: #3b2d28;
+    --luxe-taupe: #6b5349;
+    --luxe-gold: #c89535;
+    --luxe-gold-light: #edd07c;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: #ffffff;
+    color: var(--luxe-navy);
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-editorial {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+}
+
+.text-gold-metallic {
+  background: linear-gradient(120deg,
+      #9e6e1e 0%,
+      #cfa042 38%,
+      #edd07c 68%,
+      #b6842c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gold-champagne {
+  background: linear-gradient(120deg,
+      #d6a748 0%,
+      #f5dc8e 50%,
+      #cfa042 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-gold-metallic {
+  background: linear-gradient(110deg,
+      #d4a441 0%,
+      #f1d483 48%,
+      #c69335 100%);
+}
+
+.bg-luxe-navy-glow {
+  background-color: #081324;
+  background-image:
+    radial-gradient(circle at 12% 18%,
+      rgba(212, 164, 65, 0.16) 0%,
+      transparent 42%),
+    radial-gradient(circle at 88% 82%,
+      rgba(212, 164, 65, 0.12) 0%,
+      transparent 45%);
+}
